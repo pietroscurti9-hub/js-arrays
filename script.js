@@ -1,10 +1,10 @@
 const teachers = [
-  'Nathan',
-  'Ed',
-  'Fabio',
+  'Nathan', 
+  'Ed', 
+  'Fabio', 
   'Phil',
   'Carlo',
-  'Lewis',
+  'Lewis', 
   'Luca'
 ]; // NON MODIFICARE QUESTA VARIABILE
 
@@ -31,10 +31,24 @@ teachers.unshift("Sarah")
 console.log (teachers)
 // 7. Trova l'indice dell'insegnante 'Lewis' nell'array teachers
 // e salvalo nella variabile lewisIndex
-const lewisIndex = teachers[5];
+let lewisIndex;
+for (let i = 0; i < teachers.length; i++) {
+
+    if (teachers[i] === "Lewis") {
+        lewisIndex = i;
+    }
+} 
 console.log(lewisIndex);
+
+// oppure
+
+console.log(teachers.indexOf("Lewis"));
+
+
 
 
 // 8. Verifica se l'array teachers è vuoto
 // e salva il risultato nella variabile isTeachersEmpty
-const isTeachersEmpty = null;
+const isTeachersEmpty = teachers.length === 0 
+console.log(isTeachersEmpty);
+
